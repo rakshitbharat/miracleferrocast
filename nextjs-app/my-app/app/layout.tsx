@@ -1,11 +1,23 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Roboto, Roboto_Slab } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
 const inter = Inter({
   variable: "--font-inter",
+  subsets: ["latin"],
+});
+
+const roboto = Roboto({
+  weight: ['300', '400', '500', '700'],
+  variable: "--font-primary",
+  subsets: ["latin"],
+});
+
+const robotoSlab = Roboto_Slab({
+  weight: ['300', '400', '500', '700'],
+  variable: "--font-secondary",
   subsets: ["latin"],
 });
 
@@ -61,7 +73,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${roboto.variable} ${robotoSlab.variable} font-sans antialiased`}>
         <Header />
         <main className="pt-16">
           {children}
