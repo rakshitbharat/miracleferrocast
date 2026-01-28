@@ -98,6 +98,37 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Why Choose Us */}
+      <section className="py-24 bg-[#1d2127]">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <span className="text-[#e04622] font-medium mb-4 block">Why Choose Us</span>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+              What Sets Us Apart
+            </h2>
+            <p className="text-gray-400 text-lg">
+              We deliver quality, precision, and reliability in every casting we produce.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              { title: "Quality Excellence", desc: "ISO 9001:2015 certified with rigorous quality control at every stage.", icon: "Award" },
+              { title: "Advanced Technology", desc: "State-of-the-art CNC machines and modern manufacturing processes.", icon: "Lightbulb" },
+              { title: "Timely Delivery", desc: "On-time delivery commitment with efficient production planning.", icon: "Clock" },
+            ].map((item, index) => (
+              <div key={index} className="bg-white/5 backdrop-blur p-8 rounded-2xl hover:bg-white/10 transition-colors">
+                <div className="w-14 h-14 bg-[#e04622]/20 rounded-xl flex items-center justify-center mb-6">
+                  <span className="text-2xl font-bold text-[#e04622]">{index + 1}</span>
+                </div>
+                <h3 className="text-xl font-bold text-white mb-4">{item.title}</h3>
+                <p className="text-gray-400">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* About Section */}
       <section className="py-24 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -143,7 +174,7 @@ export default function HomePage() {
                 ))}
               </ul>
               <Link
-                href="/about"
+                href="/company"
                 className="inline-flex items-center text-[#e04622] font-medium hover:underline"
               >
                 Learn More About Us
@@ -206,6 +237,79 @@ export default function HomePage() {
               View All Services
               <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Projects Gallery */}
+      <section className="py-24 bg-gray-50">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <span className="text-[#e04622] font-medium mb-4 block">Our Work</span>
+            <h2 className="text-4xl md:text-5xl font-bold text-[#1d2127] mb-6">
+              Projects Gallery
+            </h2>
+            <p className="text-gray-600 text-lg">
+              Explore our portfolio of precision casting projects delivered to clients worldwide.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {[
+              { src: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=400&q=80", alt: "Project 1" },
+              { src: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&q=80", alt: "Project 2" },
+              { src: "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=400&q=80", alt: "Project 3" },
+              { src: "https://images.unsplash.com/photo-1622675363311-3e1904dc1885?w=400&q=80", alt: "Project 4" },
+              { src: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=400&q=80", alt: "Project 5" },
+              { src: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=400&q=80", alt: "Project 6" },
+              { src: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&q=80", alt: "Project 7" },
+              { src: "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=400&q=80", alt: "Project 8" },
+            ].map((project, index) => (
+              <div key={index} className="relative aspect-square rounded-xl overflow-hidden group cursor-pointer">
+                <Image
+                  src={project.src}
+                  alt={project.alt}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-[#1d2127]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <span className="text-white font-medium">View Project</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Clients Slider */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <span className="text-[#e04622] font-medium mb-4 block">Partners</span>
+            <h2 className="text-4xl md:text-5xl font-bold text-[#1d2127] mb-6">
+              Our Clients
+            </h2>
+            <p className="text-gray-600 text-lg">
+              We are proud to serve leading companies across various industries.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+            {[
+              { name: "SIEMENS", color: "text-blue-600" },
+              { name: "Lubi", color: "text-red-600" },
+              { name: "Bharat Bijilee", color: "text-green-600" },
+              { name: "KEI", color: "text-orange-600" },
+              { name: "Anchor", color: "text-blue-800" },
+              { name: "Sujata", color: "text-purple-600" },
+              { name: "Havells", color: "text-red-700" },
+              { name: "Crompton", color: "text-blue-500" },
+              { name: "Orbit", color: "text-gray-600" },
+            ].map((client, index) => (
+              <div key={index} className={`text-2xl font-bold ${client.color} opacity-60 hover:opacity-100 transition-opacity`}>
+                {client.name}
+              </div>
+            ))}
           </div>
         </div>
       </section>

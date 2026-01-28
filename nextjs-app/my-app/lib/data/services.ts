@@ -24,8 +24,8 @@ export interface ProcessStep {
 export const services: Service[] = [
   {
     id: "1",
-    slug: "electric-motor-casting",
-    title: "Electric Motor Casting",
+    slug: "electric-motor-body-casting",
+    title: "Electric Motor Body Casting",
     shortDescription: "High-quality castings for electric motors with precision engineering and superior durability for industrial applications.",
     fullDescription: "Miracle Ferrocast specializes in manufacturing high-quality electric motor castings that meet the stringent requirements of modern industrial applications. Our electric motor castings are engineered with precision to ensure optimal performance, durability, and efficiency. We utilize advanced casting techniques and premium-grade materials to produce components that withstand the demanding conditions of industrial environments. Our state-of-the-art manufacturing facility ensures consistent quality and dimensional accuracy in every casting we produce.",
     image: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800&q=80",

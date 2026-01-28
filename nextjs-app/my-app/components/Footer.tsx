@@ -105,10 +105,10 @@ export function Footer() {
             <ul className="space-y-3">
               <li>
                 <Link
-                  href="/services/electric-motor-casting"
+                  href="/services/electric-motor-body-casting"
                   className="text-gray-400 hover:text-[#e04622] transition-colors text-sm"
                 >
-                  Electric Motor Casting
+                  Electric Motor Body Casting
                 </Link>
               </li>
               <li>
@@ -208,7 +208,7 @@ export function Footer() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm text-center md:text-left">
-              &copy; {currentYear} Miracle Ferrocast. All rights reserved.
+              &copy; {currentYear} Miracle Ferrocast. All Rights Reserved By Miracle Ferrocast Pvt. Ltd.
             </p>
             <div className="flex space-x-6">
               <Link

@@ -13,6 +13,20 @@ const nextConfig: NextConfig = {
     ],
   },
   trailingSlash: true,
+  async redirects() {
+    return [
+      {
+        source: "/about",
+        destination: "/company",
+        permanent: true,
+      },
+      {
+        source: "/services/electric-motor-casting",
+        destination: "/services/electric-motor-body-casting",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

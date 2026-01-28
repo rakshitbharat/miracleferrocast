@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@300;400;500;700&display=swap');
 
 @custom-variant dark (&:is(.dark *));
 
@@ -54,7 +55,7 @@
   --card-foreground: oklch(0.147 0.004 49.25);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.147 0.004 49.25);
-  --primary: oklch(0.216 0.006 56.043);
+  --primary: #e04622;
   --primary-foreground: oklch(0.985 0.001 106.423);
   --secondary: oklch(0.97 0.001 106.424);
   --secondary-foreground: oklch(0.216 0.006 56.043);
@@ -79,6 +80,13 @@
   --sidebar-accent-foreground: oklch(0.216 0.006 56.043);
   --sidebar-border: oklch(0.923 0.003 48.717);
   --sidebar-ring: oklch(0.709 0.01 56.259);
+  
+  /* Custom colors */
+  --color-primary: #e04622;
+  --color-secondary: #1d2127;
+  --container-width: 1140px;
+  --font-primary: 'Roboto', sans-serif;
+  --font-secondary: 'Roboto Slab', serif;
 }
 
 .dark {
@@ -121,7 +129,16 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-primary), sans-serif;
   }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-secondary), serif;
+  }
+}
+
+/* Container max-width */
+.container {
+  max-width: var(--container-width);
 }
 
 /* Animation Utilities */

@@ -33,6 +33,12 @@ export interface CompanyStats {
   productionCapacity: string;
 }
 
+export interface TeamMember {
+  name: string;
+  role: string;
+  image: string;
+}
+
 export interface ContactInfo {
   address: string;
   phone: string;
@@ -89,44 +95,44 @@ export const companyInfo: CompanyInfo = {
   ],
   milestones: [
     {
+      year: 1975,
+      title: "Company Founded",
+      description: "Miracle Ferrocast was established with a vision to provide quality castings."
+    },
+    {
       year: 1985,
-      title: "Foundation",
-      description: "Miracle Ferrocast was established in Ahmedabad, Gujarat, with a vision to provide quality castings to the Indian market."
-    },
-    {
-      year: 1992,
       title: "Expansion",
-      description: "Expanded production capacity with new facility and added CNC machining capabilities for finished components."
+      description: "Expanded production capacity with new facility and added CNC machining capabilities."
     },
     {
-      year: 1998,
+      year: 1995,
       title: "ISO Certification",
-      description: "Achieved ISO 9001 certification, demonstrating our commitment to quality management systems."
+      description: "Achieved ISO 9001 certification, demonstrating our commitment to quality."
     },
     {
       year: 2005,
       title: "Export Markets",
-      description: "Began exporting to international markets, establishing presence in Europe, Middle East, and Southeast Asia."
+      description: "Began exporting to international markets, establishing global presence."
     },
     {
       year: 2010,
       title: "Technology Upgrade",
-      description: "Invested in advanced CNC VTL machines and automated molding lines to enhance production capabilities."
+      description: "Invested in advanced CNC VTL machines and automated molding lines."
     },
     {
       year: 2015,
       title: "30 Years of Excellence",
-      description: "Celebrated three decades of serving industries with quality castings and precision components."
+      description: "Celebrated three decades of serving industries with quality castings."
     },
     {
       year: 2020,
       title: "Industry 4.0 Integration",
-      description: "Implemented digital manufacturing solutions, IoT monitoring, and advanced quality management systems."
+      description: "Implemented digital manufacturing solutions and IoT monitoring."
     },
     {
-      year: 2025,
-      title: "40 Years Strong",
-      description: "Celebrating 40 years of casting excellence with expanded capabilities and global customer base."
+      year: 2021,
+      title: "Current State",
+      description: "Continued growth and expansion with state-of-the-art facilities."
     }
   ],
   stats: {
@@ -138,10 +144,10 @@ export const companyInfo: CompanyInfo = {
     productionCapacity: "500 MT/month"
   },
   contact: {
-    address: "Plot No. 115, G.I.D.C. Estate, Phase-2, Vatva, Ahmedabad - 382 445, Gujarat, India",
+    address: "Padamla, GIDC, 420, Sanjay Kunj Complex, Por Road, Rajkot - 360004",
     phone: "+91 98252 19080",
     email: "info@miracleferrocast.com",
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.848157518147!2d72.62844731496777!3d22.979624184973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8f5c5e0c0c0c%3A0x0!2zMjLCsDU4JzQ2LjYiTiA3MsKwMzcnNTAuMyJF!5e0!3m2!1sen!2sin!4v1234567890",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3701.7289!2d70.8!3d22.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDE4JzQ2LjYiTiA3MMKwNDgnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890",
     workingHours: "Monday - Saturday: 9:00 AM - 6:00 PM"
   },
   social: {
@@ -154,12 +160,12 @@ export const companyInfo: CompanyInfo = {
 
 export const navItems = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
+  { label: "Company", href: "/company" },
   {
     label: "Services",
     href: "/services",
     children: [
-      { label: "Electric Motor Casting", href: "/services/electric-motor-casting" },
+      { label: "Electric Motor Body Casting", href: "/services/electric-motor-body-casting" },
       { label: "End Shield Casting", href: "/services/end-shield-casting" },
       { label: "Gear Box Casting", href: "/services/gear-box-casting" },
       { label: "Precision Casting", href: "/services/precision-casting" }
@@ -182,3 +188,33 @@ export function calculateYearsOfExperience(): number {
   const currentYear = new Date().getFullYear();
   return currentYear - companyInfo.founded;
 }
+
+export const teamMembers: TeamMember[] = [
+  {
+    name: "Ashok Patel",
+    role: "CEO",
+    image: "/images/team/ashok-patel.jpg"
+  },
+  {
+    name: "Vijay Patel",
+    role: "COO",
+    image: "/images/team/vijay-patel.jpg"
+  },
+  {
+    name: "Prashant Patel",
+    role: "Director",
+    image: "/images/team/prashant-patel.jpg"
+  }
+];
+
+export const partners = [
+  "/images/partners/siemens.png",
+  "/images/partners/lubi.png",
+  "/images/partners/bharat-bijilee.png",
+  "/images/partners/ke1.png",
+  "/images/partners/anchor.png",
+  "/images/partners/sujata.png",
+  "/images/partners/havells.png",
+  "/images/partners/crompton.png",
+  "/images/partners/orbit.png"
+];
